@@ -21,6 +21,9 @@
 
 [VS Sleepware NA](https://www.victoriassecret.com/sleepwear/new-arrivals)
 
+[VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
+
+
 
 
 
