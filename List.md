@@ -23,6 +23,12 @@
 
 [VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
 
+**ASOS**
+
+[Asos - Women`s - designer sale](http://www.asos.com/women/sale/designer-brands/cat/?cid=11625&nlid=ww|sale|shop+sale+by+product)
+
+[Asos Men sale](http://www.asos.com/men/sale/cat/?cid=8409&nlid=mw|sale|shop+sale+by+product)
+20K+ sorting required
 
 
 
