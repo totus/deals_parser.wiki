@@ -17,11 +17,11 @@
 
 **Done** [VS Lingerie NA](https://www.victoriassecret.com/lingerie/new-arrivals)
 
-[VS Sports NA](https://www.victoriassecret.com/vs-sport/new-arrivals)
+**Done** [VS Sports NA](https://www.victoriassecret.com/vs-sport/new-arrivals)
 
-[VS Sleepware NA](https://www.victoriassecret.com/sleepwear/new-arrivals)
+**Done** [VS Sleepware NA](https://www.victoriassecret.com/sleepwear/new-arrivals)
 
-[VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
+**Done** [VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
 
 **ASOS**
 
