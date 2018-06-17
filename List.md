@@ -9,9 +9,9 @@
 
 **6pm:**
 
-[6pm womens NA](https://www.6pm.com/women/wAEB4gICMBiCAwP3xAE.zso?s=isNew/desc/goLiveDate/desc/recentSalesStyle/desc/)
+**Done** [6pm womens NA](https://www.6pm.com/women/wAEB4gICMBiCAwP3xAE.zso?s=isNew/desc/goLiveDate/desc/recentSalesStyle/desc/)
 
-[6pm Men`s NA](https://www.6pm.com/men/wAEC4gICMBiCAwP3xAE.zso?s=isNew/desc/goLiveDate/desc/recentSalesStyle/desc/)
+**Done** [6pm Men`s NA](https://www.6pm.com/men/wAEC4gICMBiCAwP3xAE.zso?s=isNew/desc/goLiveDate/desc/recentSalesStyle/desc/)
 
 **VS <3**
 
