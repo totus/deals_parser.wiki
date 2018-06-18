@@ -1,11 +1,10 @@
 **Amazon:**
 
-**Done** [Women`s new arrivals (130 items)](https://www.amazon.com/b?node=17595940011&lo=fashion&sort=date-desc-rank)
+**Done** [Women`s NA](https://www.amazon.com/b?node=17595940011&lo=fashion&sort=date-desc-rank)
 
-**Done** [Men`s new arrivals (125 items)](https://www.amazon.com/b?node=17589461011&lo=fashion&sort=date-desc-rank)
+**Done** [Men`s NA](https://www.amazon.com/b?node=17589461011&lo=fashion&sort=date-desc-rank)
 
-[Amazon fashion Sales&deals](https://www.amazon.com/fashion-sales-and-deals/b?node=9538491011) 
-(compare with daily deals page)
+[Amazon fashion Sales&deals](https://www.amazon.com/fashion-sales-and-deals/b?node=9538491011)
 
 **6pm:**
 
@@ -27,12 +26,12 @@
 
 [Asos - Women`s - designer sale](http://www.asos.com/women/sale/designer-brands/cat/?cid=11625&nlid=ww|sale|shop+sale+by+product)
 
-[Asos Men sale](http://www.asos.com/men/sale/cat/?cid=8409&nlid=mw|sale|shop+sale+by+product)
-20K+ sorting required
+[Asos Men`s sale](http://www.asos.com/men/sale/cat/?cid=8409&nlid=mw|sale|shop+sale+by+product)
+
 
 **Sports Direct**
 
-[Sports direct - weekly offer](https://ua.sportsdirect.com/weekly-offer?promo_name=fos-deals-r1**)**
+[Sports direct - weekly offer](https://ua.sportsdirect.com/weekly-offer?promo_name=fos-deals-r1)
 
 **Shop Disney**
 
