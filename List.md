@@ -24,9 +24,9 @@
 
 # **ASOS**
 
-[Asos - Women`s - designer sale](http://www.asos.com/women/sale/designer-brands/cat/?cid=11625&nlid=ww|sale|shop+sale+by+product)
+**Done** [Asos - Women`s - designer sale](http://www.asos.com/women/sale/designer-brands/cat/?cid=11625&nlid=ww|sale|shop+sale+by+product)
 
-[Asos Men`s sale](http://www.asos.com/men/sale/cat/?cid=8409&nlid=mw|sale|shop+sale+by+product)
+**Done** [Asos Men`s sale](http://www.asos.com/men/sale/cat/?cid=8409&nlid=mw|sale|shop+sale+by+product)
 
 
 # **Sports Direct**
