@@ -49,7 +49,7 @@
 
 [Today`s deals](https://www.amazon.co.uk/gp/deals/ref=nav_cs_gb)
 
-
+Uniqlo, Yoox, The outnet - TBD
 
 
 
