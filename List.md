@@ -31,13 +31,13 @@
 
 # **Sports Direct**
 
-[Sports direct - weekly offer](https://ua.sportsdirect.com/weekly-offer?promo_name=fos-deals-r1)
+**Done** [Sports direct - weekly offer](https://ua.sportsdirect.com/weekly-offer?promo_name=fos-deals-r1)
 
 # **Shop Disney**
 
-[Disney - new](https://www.shopdisney.com/new)
+**Done** [Disney - new](https://www.shopdisney.com/new)
 
-[Disney - sale](https://www.shopdisney.com/sale)
+**Done** [Disney - sale](https://www.shopdisney.com/sale)
 
 # **Gymboree**
 
