@@ -59,7 +59,9 @@
 
 [outnet - the hotlist](https://www.theoutnet.com/en-ua/shop/list/the-hotlist)
 
+[American Eagle Women`s NA](https://www.ae.com/women-new-arrivals/web/s-cat/90040?cm=sUS-cUSD&navdetail=mega:womens:c1:p2)
 
+[American Eagle Men`s NA](https://www.ae.com/men-new-arrivals/web/s-cat/380149?cm=sUS-cUSD&navdetail=mega:mens:c1:p2)
 
 
 
