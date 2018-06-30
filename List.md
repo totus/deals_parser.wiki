@@ -49,6 +49,18 @@
 
 [Today`s deals](https://www.amazon.co.uk/gp/deals/ref=nav_cs_gb)
 
+[Yoox - Men`s Newest arrivals](https://www.yoox.com/ua/%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%83%D0%B6%D1%87%D0%B8%D0%BD/shoponline?dept=newarrivalsmen&attributes={%27nwrrvls%27%3a[%27nwlstwk2%27]})
+
+[Yoox - Women`s Newest arrivals](https://www.yoox.com/ua/%D0%B4%D0%BB%D1%8F%20%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD/shoponline?dept=newarrivalswomen&attributes={%27nwrrvls%27%3a[%27nwlstwk2%27]})
+
+[Yoox - Design and Arts Newest](https://www.yoox.com/ua/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD+%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE/previewdesign/shoponline)
+
+
+
+
+
+
+
 Uniqlo, Yoox, The outnet - TBD
 
 
