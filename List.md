@@ -20,7 +20,7 @@
 
 **Done** [VS Sleepware NA](https://www.victoriassecret.com/sleepwear/new-arrivals)
 
-**Done** [VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
+NA -**Done** [VS Pink  Sale](https://www.victoriassecret.com/pink/sale-all-pink)
 
 # **ASOS**
 
