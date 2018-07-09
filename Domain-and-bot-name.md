@@ -1,6 +1,7 @@
+Deal with it!
+Dealwithit!
+
+
+
+Bot name:
 Nick the Greek
-nickthegreek.com.ua 
-
-
-All4sales -
-Deals4sales +
